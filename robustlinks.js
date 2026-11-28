@@ -243,7 +243,7 @@ var RobustLinks = (function() {
                     RL_appendHiddenLink(dropDownItem, 'Version archived near '+ RLPrintDate(datetime), link);
                 }
     
-                RL_appendHiddenLink(dropDownItem, '<span style="text-decoration: underline; color:#0000ff"><img src="https://robustlinks.mementoweb.org/images/robustlinks-16px.png">Robustify Your Links!</span>', 'https://robustlinks.mementoweb.org/')
+                RL_appendHiddenLink(dropDownItem, '<span style="text-decoration: underline; color:#0000ff"><img src="https://mementoweb.org/static/css/images/robustlinks_20x20.png">Robustify Your Links!</span>', 'https://robustlinks.mementoweb.org/')
     
                 dropDownList.appendChild(arrowDown);
                 dropDownList.appendChild(dropDownItem);
